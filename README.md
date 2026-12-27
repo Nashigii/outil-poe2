@@ -19,6 +19,10 @@ Au premier lancement, Windows peut afficher un avertissement bleu, car le progra
 
 Le jeu peut être en français ou en anglais.
 
+## Calculatrice
+
+Dans le jeu, **Ctrl+Y** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil. Échap la ferme.
+
 ## Ce que l'outil affiche
 
 - **Objets du marché** : prix moyen sur 6 heures, tendance sur 7 jours, ventes par heure.
