@@ -31,7 +31,7 @@ Dans le jeu, **Ctrl+F** ouvre une calculatrice qui convertit entre Exalted, Chao
 
 ## Ce que l'outil ne fait pas
 
-Il lit seulement le presse-papiers. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu. Il ne demande jamais de mot de passe.
+Il lit seulement le presse-papiers, et seulement quand le jeu est devant : ce que vous copiez ailleurs n'est jamais lu. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu. Il ne demande jamais de mot de passe.
 
 Les prix sont téléchargés depuis les serveurs publics de Grinding Gear Games et de poe.ninja. Les objets que vous copiez ne sont envoyés nulle part ; seules les icônes affichées sont téléchargées depuis le serveur d'images du jeu.
 
