@@ -21,7 +21,7 @@ Le jeu peut être en français ou en anglais.
 
 ## Calculatrice
 
-Dans le jeu, **Ctrl+Y** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil. Échap la ferme.
+Dans le jeu, **Ctrl+F** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil : si vous vous déplacez en ZQSD, prenez plutôt Ctrl+Y. Échap la ferme.
 
 ## Ce que l'outil affiche
 
