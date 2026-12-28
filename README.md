@@ -10,7 +10,7 @@ Une petite fenêtre qui s'affiche par-dessus Path of Exile 2 et donne le prix de
 
 Au premier lancement, Windows peut afficher un avertissement bleu, car le programme n'est pas signé. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
 
-L'outil vous prévient quand une nouvelle version sort. Il ne télécharge et n'installe rien tout seul.
+L'outil se met à jour tout seul : il télécharge les nouvelles versions depuis cette page, vérifie leur empreinte, et les installe quand vous le relancez. Depuis la 2.0.0 ou une version plus ancienne, il faut encore télécharger le fichier à la main, une dernière fois.
 
 ## Utiliser
 
