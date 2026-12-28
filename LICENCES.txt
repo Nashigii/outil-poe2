@@ -1,7 +1,7 @@
 Outil PoE2 utilise des données ou des tables venant des projets libres ci-dessous.
 
 ======================================================================
-Path of Building PoE2 (chiffres des bases et des bonus)
+Path of Building PoE2 (chiffres des bases, des bonus et des objets uniques)
 ======================================================================
 
 Path of Building Community:
@@ -29,7 +29,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ======================================================================
-Exiled Exchange 2 (adresses des icônes)
+Exiled Exchange 2 (adresses des icônes, texte des stats)
 ======================================================================
 
 MIT License
@@ -55,7 +55,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ======================================================================
-RePoE (noms des objets)
+RePoE (noms et images des objets)
 ======================================================================
 
 MIT License
