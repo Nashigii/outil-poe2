@@ -25,6 +25,38 @@ Le jeu peut être en français ou en anglais.
 
 Dans le jeu, **Ctrl+F** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil : si vous vous déplacez en ZQSD, prenez plutôt Ctrl+Y. Échap la ferme.
 
+## Filtre d'objets et sons
+
+Dans le panneau (clic sur le losange), **« Filtre et sons »** installe le filtre de NeverSink dans le jeu, avec les sons que vous voulez.
+
+![La fenêtre « Filtre et sons »](filtre.png)
+
+1. Choisissez le niveau du filtre, de Soft (montre presque tout) à Uber Plus Strict (cache presque tout).
+2. Choisissez un son et son volume pour chaque sorte d'objet : très cher, cher, uniques, équipement, monnaies, gemmes, pierres de téléportation, le reste. Au départ, ce sont tous ceux de NeverSink. Le bouton à droite fait écouter les vôtres, au volume choisi. 100 % est le volume de NeverSink, déjà presque toujours au maximum du jeu : ce réglage sert donc à baisser.
+3. Pour mettre votre propre son, cliquez sur « Ajouter un son » et prenez un `.mp3`. Une fenêtre vous laisse choisir le passage à garder et l'écouter.
+4. Cliquez sur « Installer dans le jeu ».
+5. Dans le jeu : Options, Jeu, Filtre d'objets. Rechargez la liste, puis choisissez « OutilPoE2 ».
+
+![Choisir un passage de sa musique](decoupe.png)
+
+La fin du passage s'éteint en douceur, et votre fichier d'origine ne change pas. Après un changement de son ou de volume, rechargez le filtre dans le jeu pour l'entendre.
+
+Il n'y a rien d'autre à télécharger : l'outil va chercher lui-même le filtre, au niveau choisi, sur la page GitHub de NeverSink. Il faut seulement une connexion internet à ce moment-là.
+
+Seuls les sons changent : ce que NeverSink montre ou cache, ses couleurs et ses tailles restent exactement les mêmes.
+
+Le filtre suit les mises à jour de NeverSink. L'outil prend la version la plus récente entre sa page GitHub et la copie que votre jeu télécharge si vous [suivez NeverSink sur le site officiel](https://www.pathofexile.com/account/view-profile/NeverSink-3349/item-filters). Cette copie est réglée sur les prix du moment ; le jeu la rafraîchit quand vous la choisissez dans ses options. L'outil refait alors son filtre aussitôt, avec vos sons, et vous n'avez plus qu'à rechoisir « OutilPoE2 ».
+
+L'outil n'écrit que ses propres fichiers (`OutilPoE2.filter` et `OutilPoE2-….mp3`), à côté de vos filtres, qu'il ne modifie jamais. « Retirer ce filtre du jeu » les enlève.
+
+### Donner ses choix à quelqu'un
+
+« Exporter ces choix » écrit un seul fichier, `Mes sons.outilpoe2`, avec vos sons, vos volumes et votre niveau de filtre. Envoyez-le à qui vous voulez. La personne ouvre l'outil, clique sur « Filtre et sons », puis sur « Importer des choix ».
+
+- Vos `.mp3` sont dans le fichier, sans leurs étiquettes (titre, image...).
+- L'outil demande avant de remplacer des choix déjà faits, et n'écrase jamais un `.mp3` du même nom.
+- Si la personne a déjà installé le filtre, son niveau reste le sien.
+
 ## Ce que l'outil affiche
 
 - **Objets du marché** : prix moyen sur 6 heures, tendance sur 7 jours, ventes par heure. L'icône en barres, sous la croix, montre à quelles heures de la journée l'objet se vend le plus.
@@ -40,12 +72,12 @@ Les heures de vente sont une moyenne sur 7 jours. Au premier lancement, l'outil 
 
 ## Ce que l'outil ne fait pas
 
-Il lit seulement le presse-papiers, et seulement quand le jeu est devant : ce que vous copiez ailleurs n'est jamais lu. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu. Il ne demande jamais de mot de passe.
+Il lit seulement le presse-papiers, et seulement quand le jeu est devant : ce que vous copiez ailleurs n'est jamais lu. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu : il ajoute seulement son propre filtre, si vous l'installez. Il ne demande jamais de mot de passe.
 
-Les prix sont téléchargés depuis les serveurs publics de Grinding Gear Games et de poe.ninja. Les objets que vous copiez ne sont envoyés nulle part ; seules les icônes affichées sont téléchargées, depuis le serveur d'images du jeu ou depuis RePoE.
+Les prix sont téléchargés depuis les serveurs publics de Grinding Gear Games et de poe.ninja. Les objets que vous copiez ne sont envoyés nulle part ; seules les icônes affichées sont téléchargées, depuis le serveur d'images du jeu ou depuis RePoE. Le filtre vient de la page GitHub de NeverSink.
 
 ## Merci à
 
-Path of Building PoE2, RePoE, Exiled Exchange 2, poe.ninja et poe2db. Les licences sont dans [LICENCES.txt](LICENCES.txt).
+NeverSink pour son filtre, Path of Building PoE2, RePoE, Exiled Exchange 2, poe.ninja et poe2db. Les licences sont dans [LICENCES.txt](LICENCES.txt).
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
