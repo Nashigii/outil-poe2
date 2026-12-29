@@ -1,7 +1,7 @@
 Outil PoE2 utilise des données ou des tables venant des projets libres ci-dessous.
 
 ======================================================================
-Path of Building PoE2 (chiffres des bases, des bonus et des objets uniques)
+Path of Building PoE2 (chiffres des bases, des bonus, des objets uniques et des monstres, formules des défenses)
 ======================================================================
 
 Path of Building Community:

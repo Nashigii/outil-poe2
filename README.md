@@ -25,6 +25,22 @@ Le jeu peut être en français ou en anglais.
 
 Dans le jeu, **Ctrl+F** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil : si vous vous déplacez en ZQSD, prenez plutôt Ctrl+Y. Échap la ferme.
 
+## Vos vraies défenses
+
+La fenêtre Personnage du jeu donne des pourcentages qui ne valent que pour un seul coup. L'armure, par exemple, enlève beaucoup à un petit coup et presque rien à un gros : le « 46 % » affiché n'est vrai que pour un petit.
+
+Ouvrez la fenêtre Personnage, puis faites **Ctrl+G**. Le raccourci se change dans le panneau de l'outil.
+
+![La fiche « Vos vraies défenses »](defenses.png)
+
+- **Votre armure, selon la taille du coup** : ce qu'elle enlève vraiment, et ce qu'il vous reste de vie et de bouclier d'énergie. C'est la formule de la version 1.0 : armure / (armure + 10 × coup). Les vieux tableaux divisent encore par 12 fois le coup.
+- **Le plus gros coup que vous encaissez**, pour chaque sorte de dégâts. Votre point faible est en orange. Contre le chaos, le bouclier compte pour moitié.
+- **Votre évasion** : le jeu la calcule face à un monstre de votre niveau, pas face à ceux des cartes.
+
+L'outil déduit votre armure du pourcentage affiché. Pour le chiffre exact, descendez jusqu'à « Armure » dans la liste du jeu et refaites Ctrl+G : il complète la fiche. Il ne connaît que ce qui est écrit dans cette fenêtre : la déviation, la garde ou une réduction des dégâts subis ne sont pas comptées.
+
+À chaque appui, l'outil prend une seule image du jeu et la lit sur votre PC, avec le lecteur de texte de Windows. L'image n'est ni enregistrée, ni envoyée. Sans appui sur la touche, il ne regarde jamais l'écran.
+
 ## Filtre d'objets et sons
 
 Dans le panneau (clic sur le losange), **« Filtre et sons »** installe le filtre de NeverSink dans le jeu, avec les sons que vous voulez.
@@ -72,7 +88,7 @@ Les heures de vente sont une moyenne sur 7 jours. Au premier lancement, l'outil 
 
 ## Ce que l'outil ne fait pas
 
-Il lit seulement le presse-papiers, et seulement quand le jeu est devant : ce que vous copiez ailleurs n'est jamais lu. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu : il ajoute seulement son propre filtre, si vous l'installez. Il ne demande jamais de mot de passe.
+Il lit le presse-papiers, et seulement quand le jeu est devant : ce que vous copiez ailleurs n'est jamais lu. Il ne regarde l'image du jeu que si vous appuyez sur Ctrl+G, une fois par appui. Il ne lit pas la mémoire du jeu, n'appuie sur aucune touche, ne clique nulle part et ne modifie aucun fichier du jeu : il ajoute seulement son propre filtre, si vous l'installez. Il ne demande jamais de mot de passe.
 
 Les prix sont téléchargés depuis les serveurs publics de Grinding Gear Games et de poe.ninja. Les objets que vous copiez ne sont envoyés nulle part ; seules les icônes affichées sont téléchargées, depuis le serveur d'images du jeu ou depuis RePoE. Le filtre vient de la page GitHub de NeverSink.
 
