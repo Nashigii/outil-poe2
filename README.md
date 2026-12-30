@@ -25,6 +25,22 @@ Le jeu peut être en français ou en anglais.
 
 Dans le jeu, **Ctrl+F** ouvre une calculatrice qui convertit entre Exalted, Chaos et Divine. Le raccourci se change dans le panneau de l'outil : si vous vous déplacez en ZQSD, prenez plutôt Ctrl+Y. Échap la ferme.
 
+## Vos affixes, notés sur 100
+
+Copiez un objet magique ou rare : chaque affixe reçoit une note, et l'objet entier aussi.
+
+![Deux fiches avec leurs notes](notes.png)
+
+**100**, c'est le meilleur affixe possible à cette place, sur cette base, en T1. **0**, il ne sert à rien. 50, c'est la moitié du meilleur, pas la moyenne de ce qu'on trouve.
+
+- **Les dégâts d'une arme sont calculés.** La note dit ce que l'affixe ajoute à une bonne arme de cette base précise. Sur une masse lente, un gros % de dégâts physiques vaut 100, et des dégâts physiques fixes 43 ; sur une dague rapide, les dégâts fixes passent devant. Des dégâts de froid ne valent presque rien sur une arme physique.
+- **Pour le reste, l'outil part de ce que les joueurs cherchent** sur cette sorte d'objet et cette base, puis suit la valeur obtenue. Sur un torse d'évasion, l'évasion fixe et le % d'évasion passent d'abord, puis la déviation et les résistances ; la dextérité vient loin derrière. Une résistance au feu y vaut 90 en T1, et 15 en T8.
+- **L'objet entier** est comparé au meilleur possible sur sa base ; un objet magique, au meilleur objet magique. Sa note monte quand les affixes s'aident : l'évasion fixe est multipliée par le %, plusieurs résistances se complètent. Elle baisse quand ils se gênent, comme deux sortes de dégâts sur la même arme. La fiche dit pourquoi.
+
+C'est un avis, pas un prix, et l'outil ne connaît pas votre personnage : un affixe mal noté peut être parfait pour lui. Cet avis s'appuie sur les affixes que le filtre de NeverSink met en avant, sur des guides, dont ceux de MetaBot pour la version 1.0 ([Titan](https://metabot.gg/en/path-of-exile-2/builds/titan), [Pathfinder](https://metabot.gg/en/path-of-exile-2/builds/pathfinder), [Chronomancer](https://metabot.gg/en/path-of-exile-2/builds/chronomancer)), et sur le prix des essences au marché du jeu, le 29/12/2026.
+
+« – » veut dire que l'outil ne sait pas noter cet affixe. Les joyaux, les reliques et les tablettes n'ont pas de note.
+
 ## Vos vraies défenses
 
 La fenêtre Personnage du jeu donne des pourcentages qui ne valent que pour un seul coup. L'armure, par exemple, enlève beaucoup à un petit coup et presque rien à un gros : le « 46 % » affiché n'est vrai que pour un petit.
@@ -35,7 +51,7 @@ Ouvrez la fenêtre Personnage, puis faites **Ctrl+G**. Le raccourci se change da
 
 - **Votre armure, selon la taille du coup** : ce qu'elle enlève vraiment, et ce qu'il vous reste de vie et de bouclier d'énergie. C'est la formule de la version 1.0 : armure / (armure + 10 × coup). Les vieux tableaux divisent encore par 12 fois le coup.
 - **Le plus gros coup que vous encaissez**, pour chaque sorte de dégâts. Votre point faible est en orange. Contre le chaos, le bouclier compte pour moitié.
-- **Votre évasion** : le jeu la calcule face à un monstre de votre niveau, pas face à ceux des cartes.
+- **Votre évasion** : ce qu'elle vaut face aux monstres des cartes. Le jeu la calcule face à un monstre de votre niveau, et de niveau 82 au plus.
 
 L'outil déduit votre armure du pourcentage affiché. Pour le chiffre exact, descendez jusqu'à « Armure » dans la liste du jeu et refaites Ctrl+G : il complète la fiche. Il ne connaît que ce qui est écrit dans cette fenêtre : la déviation, la garde ou une réduction des dégâts subis ne sont pas comptées.
 
@@ -78,7 +94,7 @@ L'outil n'écrit que ses propres fichiers (`OutilPoE2.filter` et `OutilPoE2-….
 - **Objets du marché** : prix moyen sur 6 heures, tendance sur 7 jours, ventes par heure. L'icône en barres, sous la croix, montre à quelles heures de la journée l'objet se vend le plus.
 - **Objets uniques**, reliques comprises : estimation de poe.ninja, et qualité de vos stats de 0 à 100 % entre le pire et le meilleur tirage possible. « Imp. » marque l'implicite de la base, « U » les stats propres à l'unique. Le bouton « Voir le prix avec vos stats » ouvre le site officiel, avec une recherche déjà prête : le même unique, avec vos valeurs exactes ou meilleures. L'implicite de la base est cherché parmi les implicites, et une stat locale (comme le bouclier d'énergie d'un casque) parmi les stats locales. Pour un malus (« 21% de Réduction »), moins il y en a, meilleure est la note ; le site l'écrit avec un nombre négatif (-21).
 - **Objets blancs** (équipement, charmes, flacons, joyaux) : rang de la base, et un lien vers le site officiel avec une recherche déjà prête. Votre base est comparée à celles qui la valent : le plus petit niveau d'objet qui ouvre les mêmes tiers, et un implicite voisin du vôtre (26 à 28 pour 27). Une base exceptionnelle est comparée à celles qui ont la même qualité et les mêmes châsses.
-- **Objets magiques et rares** : une ligne par stat, avec son tier et sa case. L'implicite est en haut (« Imp. »), puis viennent les préfixes (« Préf. ») et les suffixes (« Suff. »). Deux bonus qui donnent la même stat sont additionnés (« 34 + 96 »), et l'autre stat d'un hybride a sa propre case. Décochez ce qui ne vous intéresse pas : le site ne cherche que ce qui est coché, au même tier ou à vos valeurs.
+- **Objets magiques et rares** : une ligne par stat, avec son tier et sa case. L'implicite est en haut (« Imp. »), puis viennent les préfixes (« Préf. ») et les suffixes (« Suff. »). Deux bonus qui donnent la même stat sont additionnés (« 34 + 96 »), et l'autre stat d'un hybride a sa propre case. Décochez ce qui ne vous intéresse pas : le site ne cherche que ce qui est coché, au même tier ou à vos valeurs. À droite, la note de chaque affixe.
 - **Marques** : une stat fissurée, profanée (abysse) ou d'artisanat (essence, alliage) a une deuxième case, à droite. Cochée, le site ne montre que les objets qui ont cette marque ; décochée, il cherche la stat d'où qu'elle vienne. Même principe pour un objet corrompu ou runeforgé, et pour sa base.
 - **Gemmes taillées** : prix de la gemme brute du même niveau, qui permet de tailler la même, et un lien vers celles en vente.
 - **Reliques, tablettes et pierres de téléportation** : les mêmes cases. Une tablette a aussi l'estimation de poe.ninja.
